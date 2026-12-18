@@ -1,8 +1,8 @@
 class Pomo < Formula
   desc "Minimal Pomodoro timer for the terminal"
   homepage "https://github.com/powersagitar/pomo"
-  url "https://github.com/powersagitar/pomo/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "7104ba88ac89c297705a56c5cf90f256f507760d2ca4cefa67f6e1084cb4119e"
+  url "https://github.com/powersagitar/pomo/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "87062b77160b4932c3e8cb4bdb09b636a6146285e8db072a71d3358f1e9533d2"
   license "GPL-3.0-only"
 
   bottle do
