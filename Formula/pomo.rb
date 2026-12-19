@@ -6,9 +6,9 @@ class Pomo < Formula
   license "GPL-3.0-only"
 
   bottle do
-    root_url "https://github.com/powersagitar/homebrew-tap/releases/download/pomo-0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "da59e45c62466d52af943beaa93dbe6b4d7f98c8df453818654cdf49b962852e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "d80d8f119e48a5ba7622eb4ba2997ad1e1bad5cea8dc8db5d95920043fa9fc69"
+    root_url "https://github.com/powersagitar/homebrew-tap/releases/download/pomo-0.2.0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a3203e4d208a85233aa01c1b26e57411950059d1330d25719352e6305603d261"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "aff77e07266f36ad7aed914321c7a1c0ebc9dfc302271cdda7d587921d9fbfbf"
   end
 
   def install
